@@ -1192,7 +1192,7 @@ Minor contributor to R package [see](https://easystats.github.io/see/), which pr
 
  Invited speaker for Science Café by University of Nebraska State Museum: \"Pawsitive Psychology: Dog-Human Bonds\"
 
- Facilitator of Girl Scout Troop 20606 Animal Helpers badge
+ Facilitated Girl Scout Troop #20606 Animal Helpers badge
 
 [2019-2026]{.aside} 
 
@@ -1236,4 +1236,4 @@ Minor contributor to R package [see](https://easystats.github.io/see/), which pr
  
  Developed video on dog color vision for Lincoln Public Schools
  
- 
+ Facilitated Girl Scout Troop #20821 Animal Helpers badge

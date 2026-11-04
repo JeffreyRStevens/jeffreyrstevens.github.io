@@ -985,12 +985,21 @@ Reprinted as: Thayer, E.R., & Stevens, J.R. (2024). Effects of human-animal inte
 
 [In press]{.aside}
 
-105. Espinosa, J., Cavalli, C., Bentosela, M., Bhadra, A., & **Stevens, J.R.** (2026). Beyond WEIRD humans and STRANGE dogs: Using big team science to improve generalizability and reproducibility in comparative psychology. _Current Directions in Psychological Science_. [doi:10.1177/09637214261450055](https://doi.org/10.1177/09637214261450055)
+105. Espinosa, J., Cavalli, C., Bentosela, M., Bhadra, A., & **Stevens, J.R.** (in press). Beyond WEIRD humans and STRANGE dogs: Using big team science to improve generalizability and reproducibility in comparative psychology. _Current Directions in Psychological Science_. [doi:10.1177/09637214261450055](https://doi.org/10.1177/09637214261450055)
 
 ::: {.content-visible when-format="html"}
 <a href="pubs/espinosa_etal_2026_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
 <a href="https://doi.org/10.31234/osf.io/e5wua_v2" title="Preprint" class="cv-pub-links">Preprint</a>
 <a href="https://www.psychologicalscience.org/news/2026-jul-canine-science.html" title="Press" class="cv-pub-links">Press</a>
+:::
+
+106. **Stevens, J.R.**, Gatesy-Davis, A., Couture, S., & Worth, Y. (forthcoming). Color preferences in dogs: A replication study. _Animal Cognition_. [doi:10.31234/osf.io/v8phx_v3](https://doi.org/10.31234/osf.io/v8phx_v3)
+
+::: {.content-visible when-format="html"}
+<a href="pubs/stevens_etal_2026_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
+<a href="https://osf.io/kh3s5/" title="Data, code, reproducible materials" class="cv-pub-links">Data & code</a>
+<a href="https://github.com/unl-cchil/colorpreference" title="GitHub" class="cv-pub-links">GitHub</a>
+<a href="https://osf.io/preprints/psyarxiv/v8phx_v3" title="Preprint" class="cv-pub-links">Preprint</a>
 :::
 
 
@@ -1046,15 +1055,6 @@ Lonardo, L., Pelgrim, M.H., & **Stevens, J.R.** (2026). Practical considerations
 <a href="pubs/stevens_etal_2021_SM.pdf" title="Supplementary Materials" class="cv-pub-links">SM</a>
 <a href="https://osf.io/xnwra/" title="Data, code, reproducible materials" class="cv-pub-links">Data & code</a>
 <a href="https://psyarxiv.com/csnqv" title="Preprint" class="cv-pub-links">Preprint</a>
-:::
-
-**Stevens, J.R.**, Gatesy-Davis, A., Couture, S., & Worth, Y. (2026). Color preferences in dogs: A replication study. _PsyArXiv_. [doi:10.31234/osf.io/v8phx_v2](https://doi.org/10.31234/osf.io/v8phx_v2)
-
-::: {.content-visible when-format="html"}
-<a href="pubs/stevens_etal_2026_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
-<a href="https://osf.io/kh3s5/" title="Data, code, reproducible materials" class="cv-pub-links">Data & code</a>
-<a href="https://github.com/unl-cchil/colorpreference" title="GitHub" class="cv-pub-links">GitHub</a>
-<a href="https://osf.io/preprints/psyarxiv/v8phx_v1" title="Preprint" class="cv-pub-links">Preprint</a>
 :::
 
 
