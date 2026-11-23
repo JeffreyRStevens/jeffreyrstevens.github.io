@@ -993,7 +993,7 @@ Reprinted as: Thayer, E.R., & Stevens, J.R. (2024). Effects of human-animal inte
 <a href="https://www.psychologicalscience.org/news/2026-jul-canine-science.html" title="Press" class="cv-pub-links">Press</a>
 :::
 
-106. **Stevens, J.R.**, Gatesy-Davis, A., Couture, S., & Worth, Y. (forthcoming). Color preferences in dogs: A replication study. _Animal Cognition_. [doi:10.31234/osf.io/v8phx_v3](https://doi.org/10.31234/osf.io/v8phx_v3)
+106. **Stevens, J.R.**, Gatesy-Davis, A., Couture, S., & Worth, Y. (in press). Color preferences in dogs: A replication study. _Animal Cognition_. [doi:10.1007/s10071-026-02124-7](https://doi.org/10.1007/s10071-026-02124-7)
 
 ::: {.content-visible when-format="html"}
 <a href="pubs/stevens_etal_2026_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
