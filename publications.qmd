@@ -955,7 +955,17 @@ Reprinted as: Thayer, E.R., & Stevens, J.R. (2024). Effects of human-animal inte
 
 [2026]{.aside}
 
-103. \*Gatesy-Davis, A., & **Stevens, J.R.** (2026). The ideal herding dog: personality and behavioral traits predict herding ability. _Applied Animal Behaviour Science_. 305, 107204. [doi:10.1016/j.applanim.2026.107204](https://doi.org/10.1016/j.applanim.2026.107204)
+103. Espinosa, J., Cavalli, C., Bentosela, M., Bhadra, A., & **Stevens, J.R.** (2026). Beyond WEIRD humans and STRANGE dogs: Using big team science to improve generalizability and reproducibility in comparative psychology. _Current Directions in Psychological Science_. 35(6), 329-335.  [doi:10.1177/09637214261450055](https://doi.org/10.1177/09637214261450055)
+
+::: {.content-visible when-format="html"}
+<a href="pubs/espinosa_etal_2026.pdf" title="PDF" class="cv-pub-links">PDF</a>
+<a href="https://doi.org/10.31234/osf.io/e5wua_v2" title="Preprint" class="cv-pub-links">Preprint</a>
+<a href="https://www.psychologicalscience.org/news/2026-jul-canine-science.html" title="Press" class="cv-pub-links">Press</a>
+<a href="https://doi.org/10.1177/09637214261450055" title="Open Access" class="cv-pub-links">
+{{<ai open-access>}}</a>
+:::
+
+104. \*Gatesy-Davis, A., & **Stevens, J.R.** (2026). The ideal herding dog: personality and behavioral traits predict herding ability. _Applied Animal Behaviour Science_. 305, 107204. [doi:10.1016/j.applanim.2026.107204](https://doi.org/10.1016/j.applanim.2026.107204)
 
 ::: {.content-visible when-format="html"}
 <a href="pubs/gatesy-davis_stevens_2025_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
@@ -965,33 +975,23 @@ Reprinted as: Thayer, E.R., & Stevens, J.R. (2024). Effects of human-animal inte
 :::
 
 
-104. \*Pachunka, A., \*Jeffries, J.B., Karr, L., Luck, L., Reiling, B.A., Schultz, D., & **Stevens, J.R.** (2026). Effects of human-animal interaction on positive youth development: A replication study. _People and Animals: The International Journal of Research and Practice_. 9(1), 5. <https://docs.lib.purdue.edu/paij/vol9/iss1/5>
+105. \*Pachunka, A., \*Jeffries, J.B., Karr, L., Luck, L., Reiling, B.A., Schultz, D., & **Stevens, J.R.** (2026). Effects of human-animal interaction on positive youth development: A replication study. _People and Animals: The International Journal of Research and Practice_. 9(1), 5. <https://docs.lib.purdue.edu/paij/vol9/iss1/5>
 
 ::: {.content-visible when-format="html"}
 <a href="pubs/pachunka_etal_2024.pdf" title="PDF" class="cv-pub-links">PDF</a>
 <a href="https://osf.io/8tkhp/" title="Data, code, reproducible materials" class="cv-pub-links">Data & code</a>
 <a href="https://github.com/unl-cchil/haipyd" title="GitHub" class="cv-pub-links">GitHub</a>
 <a href="https://doi.org/10.31234/osf.io/ge7bf_v2" title="Preprint" class="cv-pub-links">Preprint</a>
+<a href="https://docs.lib.purdue.edu/paij/vol9/iss1/5" title="Open Access" class="cv-pub-links">
+{{<ai open-access>}}</a>
 :::
 
-
-::: {.content-visible when-format="pdf"}
-\newpage
-:::
 
 ::: {.content-visible when-format="html"}
 ### In press
 :::
 
 [In press]{.aside}
-
-105. Espinosa, J., Cavalli, C., Bentosela, M., Bhadra, A., & **Stevens, J.R.** (in press). Beyond WEIRD humans and STRANGE dogs: Using big team science to improve generalizability and reproducibility in comparative psychology. _Current Directions in Psychological Science_. [doi:10.1177/09637214261450055](https://doi.org/10.1177/09637214261450055)
-
-::: {.content-visible when-format="html"}
-<a href="pubs/espinosa_etal_2026_preprint.pdf" title="PDF" class="cv-pub-links">PDF</a>
-<a href="https://doi.org/10.31234/osf.io/e5wua_v2" title="Preprint" class="cv-pub-links">Preprint</a>
-<a href="https://www.psychologicalscience.org/news/2026-jul-canine-science.html" title="Press" class="cv-pub-links">Press</a>
-:::
 
 106. **Stevens, J.R.**, Gatesy-Davis, A., Couture, S., & Worth, Y. (in press). Color preferences in dogs: A replication study. _Animal Cognition_. [doi:10.1007/s10071-026-02124-7](https://doi.org/10.1007/s10071-026-02124-7)
 
@@ -1000,6 +1000,8 @@ Reprinted as: Thayer, E.R., & Stevens, J.R. (2024). Effects of human-animal inte
 <a href="https://osf.io/kh3s5/" title="Data, code, reproducible materials" class="cv-pub-links">Data & code</a>
 <a href="https://github.com/unl-cchil/colorpreference" title="GitHub" class="cv-pub-links">GitHub</a>
 <a href="https://osf.io/preprints/psyarxiv/v8phx_v3" title="Preprint" class="cv-pub-links">Preprint</a>
+<a href="https://doi.org/10.1007/s10071-026-02124-7" title="Open Access" class="cv-pub-links">
+{{<ai open-access>}}</a>
 :::
 
 
