@@ -67,11 +67,11 @@ Kmila is an Animal Science major on the Pre-Vet track. She is passionate about a
 Susannah is pursuing a dual major in Biological Sciences and Psychology at UNL. She aspires to go to graduate school to become a researcher and hopes to add to the scientific world with her interest in animal behavior. She learned about the lab after her dog, Bean, was a participant, and after looking through previous research, was interested in what the lab was doing. She is now excited to contribute to the amazing studies.
 
 
-### Oliver Johnson
+<!-- ### Oliver Johnson -->
 
-![](images/oliver_johnson.jpeg){fig-alt="Oliver Johnson" width="200" fig-align="left"}
+<!-- ![](images/oliver_johnson.jpeg){fig-alt="Oliver Johnson" width="200" fig-align="left"} -->
 
-Oliver is from La Vista, Nebraska and is currently studying Animal Science while balancing work and volunteering. He is passionate about animals and has experience volunteering at humane societies and working with dogs, but he also has a strong interest in the automotive field. He enjoys hands on work, learning new skills, and finding ways to grow.
+<!-- Oliver is from La Vista, Nebraska and is currently studying Animal Science while balancing work and volunteering. He is passionate about animals and has experience volunteering at humane societies and working with dogs, but he also has a strong interest in the automotive field. He enjoys hands on work, learning new skills, and finding ways to grow. -->
 
 
 ### Claire Kolbet
